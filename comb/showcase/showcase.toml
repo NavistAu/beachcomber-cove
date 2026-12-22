@@ -63,5 +63,5 @@ return = "{{ result | poll('60s', 2) }}"
 pill = "{% macro pill(label, val) %}[{{ label }}:{{ val }}]{% endmacro %}"
 
 [client.providers.showcase.template]
-badge = "{{ _.macro('showcase', 'pill')(label='metric', val=showcase.metric) }} ({{ showcase.status }})"
+badge = "{% from 'showcase:macro.pill' import pill %}{{ pill('metric', showcase.metric) }} ({{ showcase.status }})"
 memo_banner = "{{ (showcase.layered ~ ' @ ' ~ showcase.cluster.region) | cache('10s') | upper }}"
