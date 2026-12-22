@@ -1,0 +1,67 @@
+# Beachcomber Showcase Provider (`comb ditty add comb/showcase`)
+#
+# Exercises every major visual state and engine feature in `comb status` and `comb ui`:
+#   - Fast active poll (`★`) with changing values
+#   - Short-TTL decay (`★ -> 3 -> 2 -> 1 -> 0 -> evicted`)
+#   - Once-only static-like Source (`once`)
+#   - Nested JSON objects & arrays (inline tree expansion)
+#   - Long truncated string (inline full-text expansion)
+#   - Multi-layer cascade (layer `comb put` / `comb persist` over `showcase.layered`)
+#   - Warning (`_.log.warn`), failing with backoff (`failback` / `⚠ #N`), fatal stop (`_.log.fatal` / `⚠ stop`)
+#   - Live `product` template, memoized `| cache()` template, and `:template._.macro.*` helper
+#
+# Quick tour:
+#   comb get showcase.metric showcase.decaying showcase.cluster showcase.summary showcase.layered showcase.status showcase.badge showcase.memo_banner
+#   comb get showcase.health showcase.stopped
+#   comb persist showcase.layered '"from-persist"' && comb put showcase.layered '"from-put"'
+#   for n in 18 32 45 28 61 54 79 66; do comb persist -P history showcase.spark "$n"; done
+#   comb ui -i provider=showcase
+
+[daemon.providers.showcase.sources.live]
+data = "{{ _.now() }}"
+result.metric = "{{ 20 + ((data * 17) % 75) }}"
+result.tick   = "{{ data % 1000 }}"
+return = "{{ result | poll('3s', 12) }}"
+
+[daemon.providers.showcase.sources.decaying]
+data = "{{ _.now() }}"
+result.decaying = "{{ 'tick-' ~ (data % 100) }}"
+return = "{{ result | poll('4s', 2) }}"
+
+[daemon.providers.showcase.sources.nested]
+data = "{{ _.now() }}"
+result.cluster = "{{ {'region': 'ap-southeast-2', 'healthy': true, 'nodes': ['proto', 'togusa', 'borma'], 'load': 10 + (data % 40)} }}"
+result.tags    = "{{ ['prod', 'comb-ui', 'v0.15'] }}"
+return = "{{ result | poll('15s', 8) }}"
+
+[daemon.providers.showcase.sources.long]
+data = "{{ 'ok' }}"
+result.summary = "{{ 'beachcomber centralized shell state cache — expand rows inline in comb ui to inspect full values, layer cascades, run stats, cache metadata, and persisted history sparklines' }}"
+return = "{{ result | poll('30s', 4) }}"
+
+[daemon.providers.showcase.sources.layered]
+data = "{{ 'from-source' }}"
+result.layered = "{{ data }}"
+return = "{{ result | poll('30s', 6) }}"
+
+[daemon.providers.showcase.sources.warned]
+data = "{{ _.log.warn('upstream latency above 250ms threshold') }}"
+result.status = "{{ 'degraded' }}"
+return = "{{ result | poll('20s', 6) }}"
+
+[daemon.providers.showcase.sources.failing]
+data = "{{ _.log.error('connection refused: upstream showcase endpoint unreachable') }}"
+result.health = "{{ data.missing_field }}"
+return = "{{ result | poll('20s', 4) | failback('10s', 3) }}"
+
+[daemon.providers.showcase.sources.fatal]
+data = "{{ _.log.fatal('showcase fatal stop example — press r in comb ui to retry') }}"
+result.stopped = "{{ data }}"
+return = "{{ result | poll('60s', 2) }}"
+
+[client.providers.showcase.macro]
+pill = "{% macro pill(label, val) %}[{{ label }}:{{ val }}]{% endmacro %}"
+
+[client.providers.showcase.template]
+badge = "{{ _.macro('showcase', 'pill')(label='metric', val=showcase.metric) }} ({{ showcase.status }})"
+memo_banner = "{{ (showcase.layered ~ ' @ ' ~ showcase.cluster.region) | cache('10s') | upper }}"

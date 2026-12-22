@@ -1,0 +1,21 @@
+name: Validate Cove Ditties
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install comb-ditty
+        run: |
+          # Replace with official release tarball download once v0.15.0 is published
+          echo "Install comb-ditty from NavistAu/beachcomber release assets"
+      - name: Validate manifests & index
+        if: env.COMB_DITTY_AVAILABLE == 'true'
+        run: |
+          comb-ditty check --official .
+          comb-ditty index . --check
