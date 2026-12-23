@@ -28,4 +28,4 @@ Or explore interactively at [beachcomber.sh/cove](https://beachcomber.sh/cove).
    ```
 3. Open a pull request!
 
-> **Note:** The `comb/*` namespace and `author = "NavistAu"` are reserved for official beachcomber ditties. Compiled plugins (`[[plugins]]`) and binaries (`[[bins]]`) must declare an HTTPS `source` repository URL and per-target SHA-256 checksums.
+> **Note:** The `comb/*` namespace and `author = "https://github.com/NavistAu"` are reserved for official beachcomber ditties. Compiled plugins (`[[plugins]]`) and binaries (`[[bins]]`) must declare an HTTPS `source` repository URL and per-target SHA-256 checksums.

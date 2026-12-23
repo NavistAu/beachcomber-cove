@@ -1,6 +1,6 @@
 name = "tokyo-night"
 version = "0.15.0"
 description = "Tokyo Night dark colour theme for beachcomber"
-author = "NavistAu"
+author = "https://github.com/NavistAu"
 source = "https://github.com/NavistAu/beachcomber-cove"
 themes = ["themes/tokyo-night.toml"]
