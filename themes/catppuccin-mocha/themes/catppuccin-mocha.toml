@@ -1,0 +1,45 @@
+[meta]
+name = "catppuccin-mocha"
+author = "NavistAu"
+appearance = "dark"
+description = "Catppuccin Mocha dark pastel palette"
+
+[fg]
+text = "#cdd6f4"
+muted = "dim"
+accent = "#89b4fa"
+product = "#74c7ec"
+facet = "#89dceb"
+template = "#cba6f7"
+active = "#a6e3a1"
+warn = "#f9e2af"
+error = "#f38ba8"
+tainted = "#fab387"
+
+[json]
+key = "dim"
+string = "#a6e3a1"
+number = "#fab387"
+literal = "#cba6f7"
+
+[log]
+fatal = "#f38ba8"
+error = "#f38ba8"
+warn = "#f9e2af"
+info = "#89b4fa"
+debug = "#6c7086"
+
+[surface]
+header = "#181825"
+selected = "#313244"
+subtree = "#1e1e2e"
+error = "#3b2230"
+stripe = "#232334"
+
+[pill]
+live = { fg = "#a6e3a1", bg = "#24352a" }
+paused = { fg = "#cba6f7", bg = "#2e243d" }
+warn = { fg = "#f9e2af", bg = "#383225" }
+error = { fg = "#f38ba8", bg = "#3b2230" }
+scope = { fg = "#89b4fa", bg = "#1f2a40" }
+filter = { fg = "#cdd6f4", bg = "#313244" }

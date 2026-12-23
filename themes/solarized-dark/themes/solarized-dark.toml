@@ -1,0 +1,45 @@
+[meta]
+name = "solarized-dark"
+author = "NavistAu"
+appearance = "dark"
+description = "Solarized Dark precision palette"
+
+[fg]
+text = "#839496"
+muted = "dim"
+accent = "#268bd2"
+product = "#2aa198"
+facet = "#2aa198"
+template = "#6c71c4"
+active = "#859900"
+warn = "#b58900"
+error = "#dc322f"
+tainted = "#cb4b16"
+
+[json]
+key = "dim"
+string = "#2aa198"
+number = "#d33682"
+literal = "#cb4b16"
+
+[log]
+fatal = "#dc322f"
+error = "#dc322f"
+warn = "#b58900"
+info = "#268bd2"
+debug = "#586e75"
+
+[surface]
+header = "#00212b"
+selected = "#073642"
+subtree = "#002b36"
+error = "#321d23"
+stripe = "#04303c"
+
+[pill]
+live = { fg = "#859900", bg = "#143521" }
+paused = { fg = "#6c71c4", bg = "#132946" }
+warn = { fg = "#b58900", bg = "#253219" }
+error = { fg = "#dc322f", bg = "#321d23" }
+scope = { fg = "#268bd2", bg = "#08334c" }
+filter = { fg = "#93a1a1", bg = "#073642" }

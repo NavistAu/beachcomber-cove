@@ -1,0 +1,45 @@
+[meta]
+name = "dracula"
+author = "NavistAu"
+appearance = "dark"
+description = "Dracula dark palette"
+
+[fg]
+text = "#f8f8f2"
+muted = "dim"
+accent = "#8be9fd"
+product = "#8be9fd"
+facet = "#8be9fd"
+template = "#bd93f9"
+active = "#50fa7b"
+warn = "#f1fa8c"
+error = "#ff5555"
+tainted = "#ffb86c"
+
+[json]
+key = "dim"
+string = "#f1fa8c"
+number = "#bd93f9"
+literal = "#ff79c6"
+
+[log]
+fatal = "#ff5555"
+error = "#ff5555"
+warn = "#f1fa8c"
+info = "#8be9fd"
+debug = "#6272a4"
+
+[surface]
+header = "#21222c"
+selected = "#44475a"
+subtree = "#282a36"
+error = "#42222c"
+stripe = "#2d303e"
+
+[pill]
+live = { fg = "#50fa7b", bg = "#213d2e" }
+paused = { fg = "#bd93f9", bg = "#332a47" }
+warn = { fg = "#f1fa8c", bg = "#3d3f2b" }
+error = { fg = "#ff5555", bg = "#42222c" }
+scope = { fg = "#8be9fd", bg = "#213a45" }
+filter = { fg = "#f8f8f2", bg = "#44475a" }

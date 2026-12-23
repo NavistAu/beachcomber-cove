@@ -1,0 +1,45 @@
+[meta]
+name = "monokai"
+author = "NavistAu"
+appearance = "dark"
+description = "Classic Monokai dark palette"
+
+[fg]
+text = "#f8f8f2"
+muted = "dim"
+accent = "#66d9ef"
+product = "#66d9ef"
+facet = "#66d9ef"
+template = "#ae81ff"
+active = "#a6e22e"
+warn = "#e6db74"
+error = "#f92672"
+tainted = "#fd971f"
+
+[json]
+key = "dim"
+string = "#a6e22e"
+number = "#ae81ff"
+literal = "#f92672"
+
+[log]
+fatal = "#f92672"
+error = "#f92672"
+warn = "#e6db74"
+info = "#66d9ef"
+debug = "#75715e"
+
+[surface]
+header = "#1e1f1c"
+selected = "#49483e"
+subtree = "#22231e"
+error = "#3c1f29"
+stripe = "#272822"
+
+[pill]
+live = { fg = "#a6e22e", bg = "#2a351e" }
+paused = { fg = "#ae81ff", bg = "#302840" }
+warn = { fg = "#e6db74", bg = "#3a361e" }
+error = { fg = "#f92672", bg = "#3c1f29" }
+scope = { fg = "#66d9ef", bg = "#1f3238" }
+filter = { fg = "#f8f8f2", bg = "#383830" }

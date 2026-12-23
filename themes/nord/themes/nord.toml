@@ -1,0 +1,45 @@
+[meta]
+name = "nord"
+author = "NavistAu"
+appearance = "dark"
+description = "Nord arctic, north-bluish dark palette"
+
+[fg]
+text = "#d8dee9"
+muted = "dim"
+accent = "#88c0d0"
+product = "#8fbcbb"
+facet = "#81a1c1"
+template = "#b48ead"
+active = "#a3be8c"
+warn = "#ebcb8b"
+error = "#bf616a"
+tainted = "#d08770"
+
+[json]
+key = "dim"
+string = "#a3be8c"
+number = "#b48ead"
+literal = "#81a1c1"
+
+[log]
+fatal = "#bf616a"
+error = "#bf616a"
+warn = "#ebcb8b"
+info = "#88c0d0"
+debug = "#4c566a"
+
+[surface]
+header = "#272c36"
+selected = "#434c5e"
+subtree = "#2e3440"
+error = "#422c34"
+stripe = "#353c4a"
+
+[pill]
+live = { fg = "#a3be8c", bg = "#303d35" }
+paused = { fg = "#b48ead", bg = "#393344" }
+warn = { fg = "#ebcb8b", bg = "#423e32" }
+error = { fg = "#bf616a", bg = "#422c34" }
+scope = { fg = "#88c0d0", bg = "#2c3d47" }
+filter = { fg = "#eceff4", bg = "#3b4252" }

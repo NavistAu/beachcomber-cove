@@ -1,0 +1,6 @@
+name = "dracula"
+version = "0.15.0"
+description = "Dracula dark colour theme for beachcomber"
+author = "NavistAu"
+source = "https://github.com/NavistAu/beachcomber-cove"
+themes = ["themes/dracula.toml"]

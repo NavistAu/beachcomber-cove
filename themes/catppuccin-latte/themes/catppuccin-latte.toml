@@ -1,0 +1,45 @@
+[meta]
+name = "catppuccin-latte"
+author = "NavistAu"
+appearance = "light"
+description = "Catppuccin Latte light pastel palette"
+
+[fg]
+text = "#4c4f69"
+muted = "dim"
+accent = "#1e66f5"
+product = "#209fb5"
+facet = "#04a5e5"
+template = "#8839ef"
+active = "#40a02b"
+warn = "#df8e1d"
+error = "#d20f39"
+tainted = "#fe640b"
+
+[json]
+key = "dim"
+string = "#40a02b"
+number = "#fe640b"
+literal = "#8839ef"
+
+[log]
+fatal = "#d20f39"
+error = "#d20f39"
+warn = "#df8e1d"
+info = "#1e66f5"
+debug = "#6c6f85"
+
+[surface]
+header = "#e6e9ef"
+selected = "#ccd0da"
+subtree = "#eff1f5"
+error = "#f2d5dc"
+stripe = "#e9ecf2"
+
+[pill]
+live = { fg = "#40a02b", bg = "#dcead8" }
+paused = { fg = "#8839ef", bg = "#e6dcf5" }
+warn = { fg = "#df8e1d", bg = "#f3e6cf" }
+error = { fg = "#d20f39", bg = "#f2d5dc" }
+scope = { fg = "#1e66f5", bg = "#d7e3f7" }
+filter = { fg = "#4c4f69", bg = "#dce0e8" }

@@ -17,3 +17,75 @@ description = "Live TUI (combtop) for watching the beachcomber engine, layers, s
 author = "NavistAu"
 source = "https://github.com/NavistAu/beachcomber"
 assets = ["bin"]
+
+[[ditty]]
+path = "themes/catppuccin-latte"
+name = "catppuccin-latte"
+version = "0.15.0"
+description = "Catppuccin Latte soothing pastel light colour theme for beachcomber"
+author = "NavistAu"
+source = "https://github.com/NavistAu/beachcomber-cove"
+assets = ["theme"]
+
+[[ditty]]
+path = "themes/catppuccin-mocha"
+name = "catppuccin-mocha"
+version = "0.15.0"
+description = "Catppuccin Mocha soothing pastel dark colour theme for beachcomber"
+author = "NavistAu"
+source = "https://github.com/NavistAu/beachcomber-cove"
+assets = ["theme"]
+
+[[ditty]]
+path = "themes/dracula"
+name = "dracula"
+version = "0.15.0"
+description = "Dracula dark colour theme for beachcomber"
+author = "NavistAu"
+source = "https://github.com/NavistAu/beachcomber-cove"
+assets = ["theme"]
+
+[[ditty]]
+path = "themes/gruvbox-dark"
+name = "gruvbox-dark"
+version = "0.15.0"
+description = "Gruvbox Dark retro groove colour theme for beachcomber"
+author = "NavistAu"
+source = "https://github.com/NavistAu/beachcomber-cove"
+assets = ["theme"]
+
+[[ditty]]
+path = "themes/monokai"
+name = "monokai"
+version = "0.15.0"
+description = "Classic Monokai dark colour theme for beachcomber"
+author = "NavistAu"
+source = "https://github.com/NavistAu/beachcomber-cove"
+assets = ["theme"]
+
+[[ditty]]
+path = "themes/nord"
+name = "nord"
+version = "0.15.0"
+description = "Nord arctic, north-bluish dark colour theme for beachcomber"
+author = "NavistAu"
+source = "https://github.com/NavistAu/beachcomber-cove"
+assets = ["theme"]
+
+[[ditty]]
+path = "themes/solarized-dark"
+name = "solarized-dark"
+version = "0.15.0"
+description = "Solarized Dark precision colour theme for beachcomber"
+author = "NavistAu"
+source = "https://github.com/NavistAu/beachcomber-cove"
+assets = ["theme"]
+
+[[ditty]]
+path = "themes/tokyo-night"
+name = "tokyo-night"
+version = "0.15.0"
+description = "Tokyo Night dark colour theme for beachcomber"
+author = "NavistAu"
+source = "https://github.com/NavistAu/beachcomber-cove"
+assets = ["theme"]

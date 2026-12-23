@@ -1,0 +1,45 @@
+[meta]
+name = "gruvbox-dark"
+author = "NavistAu"
+appearance = "dark"
+description = "Gruvbox Dark retro groove palette"
+
+[fg]
+text = "#ebdbb2"
+muted = "dim"
+accent = "#83a598"
+product = "#8ec07c"
+facet = "#83a598"
+template = "#d3869b"
+active = "#b8bb26"
+warn = "#fabd2f"
+error = "#fb4934"
+tainted = "#fe8019"
+
+[json]
+key = "dim"
+string = "#b8bb26"
+number = "#d3869b"
+literal = "#fe8019"
+
+[log]
+fatal = "#fb4934"
+error = "#fb4934"
+warn = "#fabd2f"
+info = "#83a598"
+debug = "#928374"
+
+[surface]
+header = "#1d2021"
+selected = "#504945"
+subtree = "#282828"
+error = "#42211e"
+stripe = "#32302f"
+
+[pill]
+live = { fg = "#b8bb26", bg = "#343620" }
+paused = { fg = "#d3869b", bg = "#3b2a30" }
+warn = { fg = "#fabd2f", bg = "#3d331d" }
+error = { fg = "#fb4934", bg = "#42211e" }
+scope = { fg = "#83a598", bg = "#253330" }
+filter = { fg = "#ebdbb2", bg = "#3c3836" }

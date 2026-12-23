@@ -1,0 +1,45 @@
+[meta]
+name = "tokyo-night"
+author = "NavistAu"
+appearance = "dark"
+description = "Tokyo Night dark palette"
+
+[fg]
+text = "#c0caf5"
+muted = "dim"
+accent = "#7aa2f7"
+product = "#7dcfff"
+facet = "#7dcfff"
+template = "#bb9af7"
+active = "#9ece6a"
+warn = "#e0af68"
+error = "#f7768e"
+tainted = "#ff9e64"
+
+[json]
+key = "dim"
+string = "#9ece6a"
+number = "#ff9e64"
+literal = "#bb9af7"
+
+[log]
+fatal = "#f7768e"
+error = "#f7768e"
+warn = "#e0af68"
+info = "#7aa2f7"
+debug = "#565f89"
+
+[surface]
+header = "#16161e"
+selected = "#292e42"
+subtree = "#1a1b26"
+error = "#38202c"
+stripe = "#1f2335"
+
+[pill]
+live = { fg = "#9ece6a", bg = "#233022" }
+paused = { fg = "#bb9af7", bg = "#2b2440" }
+warn = { fg = "#e0af68", bg = "#332c20" }
+error = { fg = "#f7768e", bg = "#38202c" }
+scope = { fg = "#7aa2f7", bg = "#1d2740" }
+filter = { fg = "#c0caf5", bg = "#292e42" }
