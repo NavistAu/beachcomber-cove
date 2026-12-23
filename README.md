@@ -7,6 +7,7 @@ The official community repository of **ditties** (provider configs, native plugi
 ```sh
 # Official NavistAu ditties
 comb ditty add comb/ui
+comb ditty add comb/tail
 comb ditty add comb/showcase
 
 # Browse all ditties

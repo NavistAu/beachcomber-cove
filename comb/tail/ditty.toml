@@ -1,0 +1,26 @@
+name = "tail"
+version = "0.15.0"
+description = "Chronological log and state-change tailer (CLI + TUI) for the beachcomber daemon"
+author = "https://github.com/NavistAu"
+source = "https://github.com/NavistAu/beachcomber"
+defaults = "tail.toml"
+
+# Populate exact release SHA-256 checksums from the v0.15.0 GitHub Release SHA256SUMS.
+[[bins]]
+name = "comb-tail"
+
+[bins.targets."aarch64-apple-darwin"]
+url = "https://github.com/NavistAu/beachcomber/releases/download/v0.15.0/comb-tail-aarch64-apple-darwin"
+sha256 = "0000000000000000000000000000000000000000000000000000000000000000"
+
+[bins.targets."x86_64-apple-darwin"]
+url = "https://github.com/NavistAu/beachcomber/releases/download/v0.15.0/comb-tail-x86_64-apple-darwin"
+sha256 = "0000000000000000000000000000000000000000000000000000000000000000"
+
+[bins.targets."x86_64-unknown-linux-gnu"]
+url = "https://github.com/NavistAu/beachcomber/releases/download/v0.15.0/comb-tail-x86_64-unknown-linux-gnu"
+sha256 = "0000000000000000000000000000000000000000000000000000000000000000"
+
+[bins.targets."x86_64-unknown-linux-musl"]
+url = "https://github.com/NavistAu/beachcomber/releases/download/v0.15.0/comb-tail-x86_64-unknown-linux-musl"
+sha256 = "0000000000000000000000000000000000000000000000000000000000000000"

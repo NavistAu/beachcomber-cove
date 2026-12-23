@@ -10,6 +10,18 @@ source = "https://github.com/NavistAu/beachcomber-cove"
 assets = ["config"]
 
 [[ditty]]
+path = "comb/tail"
+name = "tail"
+version = "0.15.0"
+description = "Chronological log and state-change tailer (CLI + TUI) for the beachcomber daemon"
+author = "https://github.com/NavistAu"
+source = "https://github.com/NavistAu/beachcomber"
+assets = [
+    "defaults",
+    "bin",
+]
+
+[[ditty]]
 path = "comb/ui"
 name = "ui"
 version = "0.15.0"

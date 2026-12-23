@@ -1,0 +1,4 @@
+lines = 100
+max_scan_bytes = 10485760
+max_tui_entries = 10000
+global_logs = true
