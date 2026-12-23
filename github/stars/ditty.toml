@@ -1,4 +1,4 @@
-name = "github"
+name = "stars"
 version = "0.1.0"
 description = "GitHub repository star count and composable 1d, 7d, and 30d delta rollups"
 author = "https://github.com/NavistAu"

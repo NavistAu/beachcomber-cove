@@ -1,4 +1,4 @@
-# github
+# github/stars
 
 GitHub repository star counts and composable 1-day, 7-day, and 30-day star delta rollups for [beachcomber](https://beachcomber.sh).
 
@@ -7,7 +7,7 @@ Activates automatically inside git repositories whose `.git/config` references a
 ## Install
 
 ```sh
-comb ditty add github
+comb ditty add github/stars
 ```
 
 ## Fields

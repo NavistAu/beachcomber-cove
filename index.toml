@@ -31,7 +31,7 @@ source = "https://github.com/NavistAu/beachcomber"
 assets = ["bin"]
 
 [[ditty]]
-path = "deps"
+path = "dev/deps"
 name = "deps"
 version = "0.1.0"
 description = "Project dependency outdated and CVE aggregator across Cargo, npm, Python, Go, Ruby, and PHP"
@@ -40,8 +40,8 @@ source = "https://github.com/NavistAu/beachcomber-cove"
 assets = ["config"]
 
 [[ditty]]
-path = "github"
-name = "github"
+path = "github/stars"
+name = "stars"
 version = "0.1.0"
 description = "GitHub repository star count and composable 1d, 7d, and 30d delta rollups"
 author = "https://github.com/NavistAu"

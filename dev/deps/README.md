@@ -1,4 +1,4 @@
-# deps
+# dev/deps
 
 Project dependency outdated and CVE aggregator for [beachcomber](https://beachcomber.sh).
 
@@ -7,7 +7,7 @@ Detects the nearest directory holding a supported dependency manifest and runs w
 ## Install
 
 ```sh
-comb ditty add deps
+comb ditty add dev/deps
 ```
 
 ## Supported ecosystems
