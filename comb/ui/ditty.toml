@@ -1,25 +1,23 @@
 name = "ui"
 version = "0.15.0"
-description = "Live TUI (combtop) for watching the beachcomber engine, layers, stats, and history"
+description = "Live interactive terminal UI (combtop) for beachcomber"
 author = "https://github.com/NavistAu"
 source = "https://github.com/NavistAu/beachcomber"
 
-# Populate exact release SHA-256 checksums from the v0.15.0 GitHub Release SHA256SUMS.
 [[bins]]
 name = "comb-ui"
-
 [bins.targets."aarch64-apple-darwin"]
 url = "https://github.com/NavistAu/beachcomber/releases/download/v0.15.0/comb-ui-aarch64-apple-darwin"
-sha256 = "0000000000000000000000000000000000000000000000000000000000000000"
-
+sha256 = "9cae5e45de383309a67fce31093c730a327c9a77cabf2ce9e4974ca17394c422"
 [bins.targets."x86_64-apple-darwin"]
 url = "https://github.com/NavistAu/beachcomber/releases/download/v0.15.0/comb-ui-x86_64-apple-darwin"
-sha256 = "0000000000000000000000000000000000000000000000000000000000000000"
-
+sha256 = "dc527bf2fca6addc67b183e5fe97f15a781f66c1eaef01aa3d6c699e06004010"
 [bins.targets."x86_64-unknown-linux-gnu"]
 url = "https://github.com/NavistAu/beachcomber/releases/download/v0.15.0/comb-ui-x86_64-unknown-linux-gnu"
-sha256 = "0000000000000000000000000000000000000000000000000000000000000000"
-
+sha256 = "88a4f05c28a5fa63af352d2a7a17f53046e830476e82e88f68ebfdf9d5cbca16"
 [bins.targets."x86_64-unknown-linux-musl"]
 url = "https://github.com/NavistAu/beachcomber/releases/download/v0.15.0/comb-ui-x86_64-unknown-linux-musl"
-sha256 = "0000000000000000000000000000000000000000000000000000000000000000"
+sha256 = "fc2fe1b3b6cefe4a8a2afd07dc69e94d6438638b27b1071bab9759e3aeb5381f"
+[bins.targets."aarch64-unknown-linux-gnu"]
+url = "https://github.com/NavistAu/beachcomber/releases/download/v0.15.0/comb-ui-aarch64-unknown-linux-gnu"
+sha256 = "75ad342bb1753b34129d64be26d1a9e1856816724ba98f1ad5e0f73e715ed63f"
